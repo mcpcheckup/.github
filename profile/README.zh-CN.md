@@ -17,6 +17,7 @@
   <a href="https://github.com/mcpcheckup/checks#use-mcp-checkup-from-your-agent"><img alt="MCP Registry：com.mcpcheckup/mcp" src="https://img.shields.io/badge/MCP%20Registry-com.mcpcheckup%2Fmcp-blue"></a>
   <a href="https://github.com/mcpcheckup/checks/blob/main/LICENSE"><img alt="checks：Apache-2.0" src="https://img.shields.io/badge/checks-Apache--2.0-blue"></a>
   <a href="https://github.com/mcpcheckup/preflight/blob/main/LICENSE"><img alt="preflight：Apache-2.0" src="https://img.shields.io/badge/preflight-Apache--2.0-blue"></a>
+  <a href="https://github.com/mcpcheckup/release-check/blob/main/LICENSE"><img alt="release-check: Apache-2.0" src="https://img.shields.io/badge/release--check-Apache--2.0-blue"></a>
 </p>
 
 MCP Checkup 观察公开的 MCP 服务器，并公布某一次运行实际看到的东西：端点有没有应答、它说的是哪一版协议、工具名和每个工具 `inputSchema` 的指纹、不带凭据就能看到的认证元数据，以及工具名和描述里的卫生信号。签过名的运行是一份你可以自己核验的证明。没有签名的运行，就如实标成未签名的观测。
@@ -158,12 +159,13 @@ Streamable HTTP，不需要认证。很多 agent 可以自己完成：让它读 
 
 ## 仓库
 
-[`checks`](https://github.com/mcpcheckup/checks) 的 README 写明采用 Apache License 2.0。两个公开仓库都带有 Apache License 2.0 的 `LICENSE` 文件。
+[`checks`](https://github.com/mcpcheckup/checks) 的 README 写明采用 Apache License 2.0。三个公开仓库都带有 Apache License 2.0 的 `LICENSE` 文件。
 
 | 仓库 | 用来做什么 |
 | --- | --- |
 | [`preflight`](https://github.com/mcpcheckup/preflight) | 同一条指令的三个落点：Claude Code 插件、Cursor 规则，以及一段 `AGENTS.md`，都是让 agent 在连接前先到 MCP Checkup 上查这台服务器。 |
 | [`checks`](https://github.com/mcpcheckup/checks) | 检查套件、签名证明所用的规范器和模式、工具集差异对比，以及离线验证器。以私有 monorepo 的快照发布。这里不合并 pull request。 |
+| [`release-check`](https://github.com/mcpcheckup/release-check) | 一个 GitHub Action：在发布前，从你自己的 runner 上观测一台 MCP 服务器，把看到的内容写进 job summary、一条 pull request 评论和一个 JSON 文件。结果不签名，不打分，不作判定，也不向 MCP Checkup 发送任何内容。以私有 monorepo 的快照发布。 |
 
 ## 离线核对我们的工作
 

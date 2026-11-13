@@ -17,6 +17,7 @@
   <a href="https://github.com/mcpcheckup/checks#use-mcp-checkup-from-your-agent"><img alt="MCP Registry: com.mcpcheckup/mcp" src="https://img.shields.io/badge/MCP%20Registry-com.mcpcheckup%2Fmcp-blue"></a>
   <a href="https://github.com/mcpcheckup/checks/blob/main/LICENSE"><img alt="checks: Apache-2.0" src="https://img.shields.io/badge/checks-Apache--2.0-blue"></a>
   <a href="https://github.com/mcpcheckup/preflight/blob/main/LICENSE"><img alt="preflight: Apache-2.0" src="https://img.shields.io/badge/preflight-Apache--2.0-blue"></a>
+  <a href="https://github.com/mcpcheckup/release-check/blob/main/LICENSE"><img alt="release-check: Apache-2.0" src="https://img.shields.io/badge/release--check-Apache--2.0-blue"></a>
 </p>
 
 MCP Checkup watches public MCP servers and publishes what one run observed: whether the endpoint answered, which protocol revision it spoke, fingerprints of the tool names and of each tool's `inputSchema`, publicly observable authentication metadata, and hygiene signals in tool names and descriptions. A signed run is an attestation you can verify yourself. A run that was not signed is shown as an unsigned observation.
@@ -158,12 +159,13 @@ About 20 requests per minute per IP address, counted per Cloudflare location. A 
 
 ## Repositories
 
-[`checks`](https://github.com/mcpcheckup/checks) states Apache License 2.0 in its README. Both public repositories ship an Apache License 2.0 `LICENSE` file.
+[`checks`](https://github.com/mcpcheckup/checks) states Apache License 2.0 in its README. All three public repositories ship an Apache License 2.0 `LICENSE` file.
 
 | Repository | What it is for |
 | --- | --- |
 | [`preflight`](https://github.com/mcpcheckup/preflight) | One instruction, three places: a Claude Code plugin, a Cursor rule, and an `AGENTS.md` snippet that say to check a server on MCP Checkup before connecting. |
 | [`checks`](https://github.com/mcpcheckup/checks) | The check suite, the canonicalizer and schema behind signed attestations, a tool-set diff, and an offline verifier. Published as snapshots of a private monorepo. Pull requests are not merged here. |
+| [`release-check`](https://github.com/mcpcheckup/release-check) | A GitHub Action that observes an MCP server from your own runner before you release it, and writes what it saw to the job summary, a pull request comment, and a JSON file. Unsigned, with no score and no verdict, and it sends nothing to MCP Checkup. Published as snapshots of a private monorepo. |
 
 ## Verify our work offline
 

@@ -17,6 +17,7 @@
   <a href="https://github.com/mcpcheckup/checks#use-mcp-checkup-from-your-agent"><img alt="MCP Registry: com.mcpcheckup/mcp" src="https://img.shields.io/badge/MCP%20Registry-com.mcpcheckup%2Fmcp-blue"></a>
   <a href="https://github.com/mcpcheckup/checks/blob/main/LICENSE"><img alt="checks: Apache-2.0" src="https://img.shields.io/badge/checks-Apache--2.0-blue"></a>
   <a href="https://github.com/mcpcheckup/preflight/blob/main/LICENSE"><img alt="preflight: Apache-2.0" src="https://img.shields.io/badge/preflight-Apache--2.0-blue"></a>
+  <a href="https://github.com/mcpcheckup/release-check/blob/main/LICENSE"><img alt="release-check: Apache-2.0" src="https://img.shields.io/badge/release--check-Apache--2.0-blue"></a>
 </p>
 
 MCP Checkup は公開 MCP サーバーを観測し、1 回の実行で見えたことを公開します。エンドポイントが応答したか、どのプロトコル改訂を話したか、ツール名と各ツールの `inputSchema` のフィンガープリント、資格情報なしで見える認証メタデータ、ツール名と説明に含まれる衛生上のシグナルです。署名された実行は、自分で検証できるアテステーションです。署名されていない実行は、未署名の観測として示されます。
@@ -158,12 +159,13 @@ IP アドレスあたり毎分おおよそ 20 リクエストで、Cloudflare �
 
 ## リポジトリ
 
-[`checks`](https://github.com/mcpcheckup/checks) の README は Apache License 2.0 と記しています。公開リポジトリはどちらも Apache License 2.0 の `LICENSE` ファイルを含みます。
+[`checks`](https://github.com/mcpcheckup/checks) の README は Apache License 2.0 と記しています。3 つの公開リポジトリはいずれも Apache License 2.0 の `LICENSE` ファイルを含みます。
 
 | リポジトリ | 役割 |
 | --- | --- |
 | [`preflight`](https://github.com/mcpcheckup/preflight) | 同じ指示が 3 か所にある。Claude Code プラグイン、Cursor ルール、`AGENTS.md` の断片。いずれも、接続前に MCP Checkup でサーバーを調べるよう伝えます。 |
 | [`checks`](https://github.com/mcpcheckup/checks) | チェックスイート、署名付きアテステーションの正規化器とスキーマ、ツールセットの差分、オフライン検証器。非公開モノレポのスナップショットとして公開されています。このリポジトリでは pull request はマージされません。 |
+| [`release-check`](https://github.com/mcpcheckup/release-check) | リリース前に、自分の runner から MCP サーバーを観測する GitHub Action。観測した内容をジョブサマリー、pull request のコメント、JSON ファイルに書き出します。署名はなく、スコアも判定もなく、MCP Checkup には何も送信しません。非公開モノレポのスナップショットとして公開されています。 |
 
 ## オフラインでこちら側の作業を検証する
 
