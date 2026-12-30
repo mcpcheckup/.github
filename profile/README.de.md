@@ -55,7 +55,7 @@ Die Suite umfasst 15 Prüfungen am Protokoll selbst. Die Tabelle ist die Kurzfor
 
 ## So läuft es ab
 
-Öffentliche Endpunkte aus MCP-Registries, dazu eine kurze handverlesene Menge, werden geprüft, ohne dass der Betreiber sich anmeldet. Server, die niemand beansprucht hat, werden alle 12 Stunden erneut geprüft. Die Berichtseite eines beanspruchten Servers zeigt, in welchem Takt dieser Server liegt.
+Öffentliche Endpunkte aus MCP-Registries, dazu eine kurze handverlesene Menge, werden geprüft, ohne dass der Betreiber sich anmeldet. Server, die niemand beansprucht hat, werden etwa einmal am Tag erneut geprüft, und seltener, wenn sie seit einem Monat nicht geantwortet haben. Die Berichtseite eines beanspruchten Servers zeigt, in welchem Takt dieser Server liegt.
 
 Ein Lauf liest, was von außen sichtbar ist. Er prüft keinen Quelltext, ruft keine Geschäftstools auf und sendet keine Zugangsdaten. Für einen Fehlerpfad ruft er einen reservierten Tool-Namen auf, der absichtlich nicht existieren sollte. Der Aufruf entfällt, wenn der Name schon in der Liste steht, die Liste nicht vollständig gelesen werden kann oder der Server Zugangsdaten verlangt.
 

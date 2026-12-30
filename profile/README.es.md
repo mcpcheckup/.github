@@ -55,7 +55,7 @@ Los cambios de nombre, de parámetros y de descripción se comparan tool por too
 
 ## Cómo funciona
 
-Los endpoints públicos que figuran en registros MCP, más un conjunto corto elegido a mano, se comprueban sin que el operador se registre. Los servidores que nadie ha reclamado se vuelven a comprobar cada 12 horas. La página de informe de un servidor reclamado muestra el ciclo en el que está.
+Los endpoints públicos que figuran en registros MCP, más un conjunto corto elegido a mano, se comprueban sin que el operador se registre. Los servidores que nadie ha reclamado se vuelven a comprobar más o menos una vez al día, y con menos frecuencia cuando llevan un mes sin responder. La página de informe de un servidor reclamado muestra el ciclo en el que está.
 
 Una ejecución lee lo que se ve desde fuera. No audita el código fuente, no llama tools de negocio y no envía credenciales. Para un camino de error llama un nombre de tool reservado, elegido para que no exista. Esa llamada se omite si el nombre ya está en la lista, si la lista no se puede leer entera o si el servidor pide credenciales.
 

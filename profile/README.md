@@ -55,7 +55,7 @@ Name, parameter, and description changes are compared tool by tool in [`packages
 
 ## How it works
 
-Public endpoints listed in MCP registries, plus a short hand-picked set, are checked without the operator signing up. Servers nobody has claimed are re-checked every 12 hours. A claimed server's report page shows the cycle that server is on.
+Public endpoints listed in MCP registries, plus a short hand-picked set, are checked without the operator signing up. Servers nobody has claimed are re-checked about once a day, and less often once they have not answered for a month. A claimed server's report page shows the cycle that server is on.
 
 A run reads what is visible from outside. It does not audit source code, it does not call business tools, and it does not send credentials. For an error path it calls one reserved tool name, chosen so the name should not exist. That call is skipped if the list already has the name, if the list cannot be read in full, or if the server asks for credentials.
 

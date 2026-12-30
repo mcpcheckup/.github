@@ -55,7 +55,7 @@ Les changements de nom, de paramètres et de description sont comparés outil pa
 
 ## Comment ça se passe
 
-Les endpoints publics listés dans les registres MCP, plus un court ensemble choisi à la main, sont contrôlés sans que l'opérateur s'inscrive. Les serveurs que personne n'a revendiqués sont revus toutes les 12 heures. La page de rapport d'un serveur revendiqué indique le cycle sur lequel il se trouve.
+Les endpoints publics listés dans les registres MCP, plus un court ensemble choisi à la main, sont contrôlés sans que l'opérateur s'inscrive. Les serveurs que personne n'a revendiqués sont revus environ une fois par jour, et moins souvent lorsqu'ils n'ont pas répondu depuis un mois. La page de rapport d'un serveur revendiqué indique le cycle sur lequel il se trouve.
 
 Une exécution lit ce qui est visible de l'extérieur. Elle n'audite pas le code source, n'appelle pas d'outils métier et n'envoie pas d'identifiants. Pour un chemin d'erreur, elle appelle un nom d'outil réservé, choisi pour ne pas exister. Cet appel est omis si le nom est déjà dans la liste, si la liste ne peut pas être lue en entier, ou si le serveur demande des identifiants.
 
